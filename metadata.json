@@ -1,0 +1,6 @@
+{
+  "name": "Blood Donation Emergency Matching System",
+  "description": "A full-stack live dashboard for registering blood donors, posting active emergency blood requests, and instantly matching patients with life-saving donors based on blood group and location.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
