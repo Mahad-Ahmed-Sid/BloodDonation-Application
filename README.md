@@ -32,4 +32,7 @@ A web-based application developed to manage blood groups, donor data, and blood 
 
 ## License
 
+This project is developed for educational and academic purposes only. It is not intended for commercial use without permission from the authors.
+
+© 2026 Team Blood Donation System. All rights reserved.
 
