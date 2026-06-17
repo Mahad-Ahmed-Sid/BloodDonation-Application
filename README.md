@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/24cc8c7f-bc02-4dc2-b832-a541dda7c34d
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+### A University Hackathon project
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```md
+# Blood donation Emergency matching system
+
+A web-based application developed to manage blood groups, donor data, and blood requests and matching features also.
+
+## Objectives
+
+- Manage donor data
+- Track requests and blood group
+- Store patient records
+
+## Technologies
+
+- Php
+- Html
+- Css
+- Typescript
+
+## Team Members
+
+- Mahad Ahmed Siddiqui, Salman Mustafa and Moazin Saeed
+
+## Screenshots
+<p align="center">
+  <img src="<img width="1920" height="2225" alt="image" src="https://github.com/user-attachments/assets/cc3c5f80-5f8e-4561-b074-076270239985" />
+" width="800">
+</p>
+
+## License
+
+
