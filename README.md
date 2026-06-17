@@ -13,13 +13,30 @@ A web-based application developed to manage blood groups, donor data, and blood 
 - Track requests and blood group
 - Store patient records
 
-## Technologies
+## AI Integration
 
-- Php
-- Html
-- Css
-- Typescript
+This Blood Donation System incorporates Artificial Intelligence to enhance user experience and improve system efficiency.
 
+### AI Features
+
+* AI-assisted frontend development and UI optimization.
+* Intelligent API handling and response management.
+* Automated data processing and validation.
+* Enhanced user interaction through AI-supported functionalities.
+
+### Technologies Used
+
+* HTML, CSS, JavaScript
+* Backend API Integration
+* AI-assisted development tools
+* Database Management System
+* Typescript, react and Node.js
+
+### Disclaimer
+
+AI tools were used to assist in the development process. Final implementation, testing, and deployment decisions were made by the project team.
+
+ 
 ## Team Members
 
 - Mahad Ahmed Siddiqui, Salman Mustafa and Moazin Saeed
@@ -32,7 +49,5 @@ A web-based application developed to manage blood groups, donor data, and blood 
 
 ## License
 
-This project is developed for educational and academic purposes only. It is not intended for commercial use without permission from the authors.
-
-© 2026 Team Blood Donation System. All rights reserved.
+This project was developed for educational purposes as part of an academic project. AI-assisted tools were used during development. The project is not intended for commercial use without permission from the authors.
 
